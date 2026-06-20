@@ -1,0 +1,1786 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rimberio Store</title>
+  <link rel="icon" href="images/icon.png">
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+  <!-- start header  -->
+  <header>
+    <div class="top-header d-flex align-items-center py-2">
+      <div class="container">
+        <div class="row">
+          <div class="col-6 col-md-4">
+            <a href="">
+              <img width="120" height="40" src="images/logo.png" alt="logo">
+            </a>
+          </div>
+          <div class="col-6 col-md-4 align-items-center">
+            <input type="text" class="form-control" placeholder="اكتب اسم المنتج للبحث عنه">
+          </div>
+          <div class="col-md-4 left-header d-flex align-items-center d-none d-lg-flex justify-content-end">
+            <a data-bs-toggle="offcanvas" href="#cart" role="button" aria-controls="offcanvasExample">
+              <span>السلة</span>
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+            <a data-bs-toggle="offcanvas" href="#login" role="button" aria-controls="offcanvasExample">
+              <span>تسجيل الدخول</span>
+              <i class="fa-solid fa-user"></i>
+            </a>
+            <a href="">
+              <span>المفضلة</span>
+              <i class="fa-solid fa-heart"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom-header">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+          <button class="navbar-toggler" menu-icon type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div>
+            <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="offcanvas" href="#login">
+              <i class="fa-solid fa-user"></i>
+            </button>
+
+            <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="offcanvas" href="#cart">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+          </div>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">الرئيسية</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#rank">التصنيفات</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#modern">الأحدث</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#sections">الأقسام</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#discounts">التخفيضات</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- end header  -->
+  <!-- start slider  -->
+
+  <section class="slider" mt-2>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-12 col-md-8">
+          <div id="main-slider" class="carousel slide">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#main-slider" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#main-slider" data-bs-slide-to="1" aria-label="Slide 2"></button>
+              <button type="button" data-bs-target="#main-slider" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="images/slider2.jpg" class="d-block w-100" alt="">
+
+              </div>
+              <div class="carousel-item">
+                <img src="images/slider1.jpg" class="d-block w-100" alt="...">
+
+              </div>
+              <div class="carousel-item">
+                <img src="images/slider3.jpg" class="d-block w-100" alt="...">
+
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#main-slider" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#main-slider" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-4 mt-2 mt-md-0">
+
+          <img width="100%" src="images/1.jpeg" height="100%" alt="">
+
+          <img class="mt-2" width="100%" src="images/" alt="">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- end slider  -->
+  <!-- start Caregories -->
+
+  <section class="categories" id="rank">
+    <h2 class="text-center section-title">كافة التصنيفات</h2>
+    <div class="container">
+      <div class="row">
+        <div class="col-6 col-md-3 mt-2">
+          <a href="category.html">
+            <div class="card cat overflow-hidden">
+              <img src="images/IMG-20250729-WA0035.jpg" alt="">
+            </div>
+            <h3 class="text-center pt-2">الجودة</h3>
+          </a>
+        </div>
+        <div class="col-6 col-md-3 mt-2">
+          <a href="category.html">
+            <div class="card cat overflow-hidden">
+              <img src="images/3.jpg"  alt="">
+            </div>
+            <h3 class="text-center pt-2">البراند</h3>
+          </a>
+        </div>
+        <div class="col-6 col-md-3 mt-2">
+          <a href="category.html">
+            <div class="card cat overflow-hidden">
+              <img src="images/2.jpeg" alt="">
+            </div>
+            <h3 class="text-center pt-2">السعر</h3>
+          </a>
+        </div>
+        <div class="col-6 col-md-3 mt-2">
+          <a href="category.html">
+            <div class="card cat overflow-hidden">
+              <img src="images/IMG-20250729-WA0007.jpg" alt="">
+            </div>
+            <h3 class="text-center pt-2">النوع</h3>
+          </a>
+        </div>
+  </section>
+
+  <!-- end Categories -->
+  <!-- start products -->
+
+  <section class="products">
+    <h2 class="text-center section-title" id="modern">الأحدث</h2>
+    <div class="container-fluid">
+
+
+
+      <div class="btn-group filter-button-group mb-3 " role="group" aria-label="Basic example">
+        <button data-filter="*" type="button" class="btn btn-primary">الكل</button>
+        <button data-filter=".wash" type="button" class="btn btn-primary">غسالات</button>
+        <button data-filter=".fridg" type="button" class="btn btn-primary">برادات</button>
+        <button data-filter=".tv" type="button" class="btn btn-primary">أجهزة التلقاز</button>
+      </div>
+
+
+
+      <div class="row row-cols-2 row-cols-md-6 all-products">
+        <div class="col product mb-3 tv">
+          <div class="card overflow-hidden">
+            <div class="quick-icons">
+              <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+              <a href=""><i class="fa-regular fa-heart"></i></a>
+              <a href=""><i class="fa-solid fa-code-compare"></i></a>
+            </div>
+            <img src="images/12.jpeg" alt="">
+            <div class="product-info">
+              <h3>Samsung Tv</h3>
+              <p>شاشة 55 بوصة 4K UHD، دعم HDR، نظام تشغيل ذكي (Android/Google TV)، واي فاي، بلوتوث، ومنافذ HDMI وUSB.
+              </p>
+              <div class="stars mb-2">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="price mb-2">
+                <span>450$</span>
+                <span>675$ </span>
+              </div>
+              <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                السلة</button>
+            </div>
+          </div>
+        </div>
+        <div class="col product mb-3 wash">
+          <div class="card overflow-hidden">
+            <div class="quick-icons">
+              <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+              <a href=""><i class="fa-regular fa-heart"></i></a>
+              <a href=""><i class="fa-solid fa-code-compare"></i></a>
+            </div>
+            <img src="images/5.jpeg" alt="">
+            <div class="product-info">
+              <h3>غسالة أوتوماتيك</h3>
+              <p>غسالة أوتوماتيكية سعة 8 كغ، برامج غسيل متعددة، تحكم رقمي، بخار، توفير طاقة، وهدوء في التشغيل.</p>
+              <div class="stars mb-2">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="price mb-2">
+                <span>560$</span>
+                <span>700$ </span>
+              </div>
+              <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                السلة</button>
+            </div>
+          </div>
+        </div>
+        <div class="col product mb-3 wash">
+          <div class="card overflow-hidden">
+            <div class="quick-icons">
+              <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+              <a href=""><i class="fa-regular fa-heart"></i></a>
+              <a href=""><i class="fa-solid fa-code-compare"></i></a>
+            </div>
+            <img src="images/6.jpeg" alt="">
+            <div class="product-info">
+              <h3>غسالة ذكية</h3>
+              <p>غسالة أوتوماتيكية سعة 7 كغ، تحميل أمامي، 1200 دورة/دقيقة، شاشة LED، تأخير التشغيل، ومناسبة للأقمشة
+                الحساسة.</p>
+              <div class="stars mb-2">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="price mb-2">
+                <span>550$</span>
+                <span>678$ </span>
+              </div>
+              <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                السلة</button>
+            </div>
+          </div>
+        </div>
+        <div class="col product mb-3 fridg">
+          <div class="card overflow-hidden">
+            <div class="quick-icons">
+              <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+              <a href=""><i class="fa-regular fa-heart"></i></a>
+              <a href=""><i class="fa-solid fa-code-compare"></i></a>
+            </div>
+            <img src="images/13.jpeg" alt="">
+            <div class="product-info">
+              <h3>براد Samsung</h3>
+              <p>براد سعة 400 لتر، تبريد تلقائي، فريزر علوي، نظام مانع تجمّد، رفوف زجاجية، وتصميم موفّر للطاقة. و يدعم
+                التكنلوجيا</p>
+              <div class="stars mb-2">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="price mb-2">
+                <span>200$</span>
+                <span>390$ </span>
+              </div>
+              <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                السلة</button>
+            </div>
+          </div>
+        </div>
+        <div class="col product mb-3 tv">
+          <div class="card overflow-hidden">
+            <div class="quick-icons">
+              <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+              <a href=""><i class="fa-regular fa-heart"></i></a>
+              <a href=""><i class="fa-solid fa-code-compare"></i></a>
+            </div>
+            <img src="images/9.jpeg" alt="">
+            <div class="product-info">
+              <h3>TV 2006</h3>
+              <p>شاشة 43 بوصة Full HD، نظام تشغيل ذكي، دعم يوتيوب ونتفليكس، صوت محيطي، ومداخل HDMI وUSB.</p>
+              <div class="stars mb-2">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="price mb-2">
+                <span>150$</span>
+                <span>200$ </span>
+              </div>
+              <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                السلة</button>
+            </div>
+          </div>
+        </div>
+        <div class="col product mb-3 wash">
+          <div class="card overflow-hidden">
+            <div class="quick-icons">
+              <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+              <a href=""><i class="fa-regular fa-heart"></i></a>
+              <a href=""><i class="fa-solid fa-code-compare"></i></a>
+            </div>
+            <img src="images/7.jpeg" alt="">
+            <div class="product-info">
+              <h3>غسالة LG</h3>
+              <p>غسالة أوتوماتيك سعة 9 كغ، تحميل علوي، 10 برامج غسيل، وظيفة تنظيف الحوض، وقفل أمان للأطفال.</p>
+              <div class="stars mb-2">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="price mb-2">
+                <span>400$</span>
+                <span>620$ </span>
+              </div>
+              <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                السلة</button>
+            </div>
+          </div>
+        </div>
+        <div class="col product mb-3 fridg">
+          <div class="card overflow-hidden">
+            <div class="quick-icons">
+              <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+              <a href=""><i class="fa-regular fa-heart"></i></a>
+              <a href=""><i class="fa-solid fa-code-compare"></i></a>
+            </div>
+            <img src="images/14.jpeg" alt="">
+            <div class="product-info">
+              <h3>براد LG</h3>
+              <p>براد سعة 320 لتر، تصميم بدون تجميد (No Frost)، فريزر سفلي، إضاءة LED داخلية، وتوفير عالي للطاقة.</p>
+              <div class="stars mb-2">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="price mb-2">
+                <span>580$</span>
+                <span>700$ </span>
+              </div>
+              <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                السلة</button>
+            </div>
+          </div>
+        </div>
+        <div class="col product mb-3 tv">
+          <div class="card overflow-hidden">
+            <div class="quick-icons">
+              <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+              <a href=""><i class="fa-regular fa-heart"></i></a>
+              <a href=""><i class="fa-solid fa-code-compare"></i></a>
+            </div>
+            <img src="images/10.jpeg" alt="">
+            <div class="product-info">
+              <h3>شاشة Gaming</h3>
+              <p>شاشة 65 بوصة 4K QLED، دعم Dolby Vision وAtmos، نظام Google TV، تحكم صوتي، وإطار نحيف أنيق. و المزيد</p>
+              <div class="stars mb-2">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="price mb-2">
+                <span>430$</span>
+                <span>769$</span>
+              </div>
+              <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                السلة</button>
+            </div>
+          </div>
+        </div>
+        <div class="col product mb-3 fridg">
+          <div class="card overflow-hidden">
+            <div class="quick-icons">
+              <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+              <a href=""><i class="fa-regular fa-heart"></i></a>
+              <a href=""><i class="fa-solid fa-code-compare"></i></a>
+            </div>
+            <img src="images/15.jpeg" alt="">
+            <div class="product-info">
+              <h3>براد Toshiba</h3>
+              <p>براد سعة 500 لتر، أبواب مزدوجة، توزيع هواء متعدد، شاشة رقمية للتحكم، ونظام تبريد سريع. و المزيد من
+                المميزات</p>
+              <div class="stars mb-2">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="price mb-2">
+                <span>367$</span>
+                <span>492$</span>
+              </div>
+              <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                السلة</button>
+            </div>
+          </div>
+        </div>
+        <div class="col product mb-3 wash">
+          <div class="card overflow-hidden">
+            <div class="quick-icons">
+              <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+              <a href=""><i class="fa-regular fa-heart"></i></a>
+              <a href=""><i class="fa-solid fa-code-compare"></i></a>
+            </div>
+            <img src="images/8.jpeg" alt="">
+            <div class="product-info">
+              <h3>غسالة Samsung</h3>
+              <p>غسالة تحميل أمامي 10 كغ، سرعة دوران 1400 دورة/دقيقة، تقنية الغسيل بالبخار، شاشة لمس، وبرامج ذكية للحفاظ
+                على الملابس.</p>
+              <div class="stars mb-2">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="price mb-2">
+                <span>190$</span>
+                <span>287$</span>
+              </div>
+              <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                السلة</button>
+            </div>
+          </div>
+        </div>
+        <div class="col product mb-3 tv">
+          <div class="card overflow-hidden">
+            <div class="quick-icons">
+              <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+              <a href=""><i class="fa-regular fa-heart"></i></a>
+              <a href=""><i class="fa-solid fa-code-compare"></i></a>
+            </div>
+            <img src="images/11.jpeg" alt="">
+            <div class="product-info">
+              <h3>تلفاز OLED</h3>
+              <p>شاشة 50 بوصة LED بدقة Full HD، نظام ذكي يدعم التطبيقات، صوت قوي مع تقنية Dolby Audio، ومنافذ HDMI
+                متعددة.</p>
+              <div class="stars mb-2">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="price mb-2">
+                <span>410$</span>
+                <span>500$</span>
+              </div>
+              <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                السلة</button>
+            </div>
+          </div>
+        </div>
+        <div class="col product mb-3 fridg">
+          <div class="card overflow-hidden">
+            <div class="quick-icons">
+              <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+              <a href=""><i class="fa-regular fa-heart"></i></a>
+              <a href=""><i class="fa-solid fa-code-compare"></i></a>
+            </div>
+            <img src="images/16.jpeg" alt="">
+            <div class="product-info">
+              <h3>براد ذكي</h3>
+              <p>براد سعة 350 لتر، فريزر علوي، تقنية No Frost، رفوف زجاج مقاوم، وإضاءة داخلية LED. و المزيد من المميزات
+              </p>
+              <div class="stars mb-2">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="price mb-2">
+                <span>600$</span>
+                <span>700$</span>
+              </div>
+              <button onclick="alert('تم  إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                السلة</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- end products  -->
+  <!-- start new products swipper -->
+
+  <section class="new-products">
+    <div class="container-fluid" id="sections">
+      <h2 class="text-center section-title">أحدث الموديلات</h2>
+      <!-- Slider main container -->
+      <div class="swiper">
+        <!-- Additional required wrapper -->
+        <div class="swiper-wrapper">
+          <!-- Slides -->
+
+          <div class="col product mb-3 cars swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0003.jpg" alt="">
+              <div class="product-info">
+                <h3>دسيرت بريس 30 لتر – تبريد صحراوي</h3>
+                <p>خزان مياه كبير، سرعة مروحة قابلة للتعديل، ونقل سهل بعجلات.</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>1200$</span>
+                  <span>1500$ </span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col product mb-3 cars swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0004.jpg" alt="">
+              <div class="product-info">
+                <h3>. كول ماستر 1.5 طن – بارد/ساخن </h3>
+                <p>تبريد وتدفئة، فلتر HEPA، ووضع تكييف ذكي مع تحكم Wi-Fi.</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>700$</span>
+                  <span>800$ </span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col product mb-3 cars swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0005.jpg" alt="">
+              <div class="product-info">
+                <h3>غسالة وتر لايف 8 كغ – أوتوماتيك </h3>
+                <p>عدة برامج غسيل، توفير في الماء والكهرباء، وسرعة دوران 1200 دورة</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>500$</span>
+                  <span>560$ </span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col product mb-3 cars swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0063.jpg" alt="">
+              <div class="product-info">
+                <h3>باريستا إكس 15 بار </h3>
+                <p>ضغط عالٍ 15 بار، رغوة كابتشينو احترافية وتدفئة سريعة. و الكثير من المميزات</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>200$</span>
+                  <span>330$ </span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col product mb-3 cars swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0025.jpg" alt="">
+              <div class="product-info">
+                <h3>ديش كير 14 مكان </h3>
+                <p>غسيل متعدد الاتجاهات، موفرة للمياه، وهدوء أثناء التشغيل. و الكثير من المميزات</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>780$</span>
+                  <span>900$ </span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col product mb-3 cars swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0011.jpg" alt="">
+              <div class="product-info">
+                <h3>كاميرا سمارٹ شيلد 1080P</h3>
+                <p>تصوير عالي الدقة Full HD، رؤية ليلية، واتصال واي‑فاي ومقاومة للعوامل</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>150$</span>
+                  <span>200$ </span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col product mb-3 cars swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0029.jpg" alt="">
+              <div class="product-info">
+                <h3>ألترا تيني 59 لتر – بسعة كاملة بارتفاع قصير</h3>
+                <p>تصميم مريح ليناسب تحت الرفوف، مع أداء تبريد ممتاز.</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>540$</span>
+                  <span>600$ </span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col product mb-3 cars swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0037.jpg" alt="">
+              <div class="product-info">
+                <h3>كومفورت بلاس 60″ – Whisper مود</h3>
+                <p>تشغيل هادئ جدًا، توفير في الطاقة، ومقبض مسطح مناسب للأسقف </p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>50$</span>
+                  <span>100$ </span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <!-- If we need pagination -->
+        <!-- <div class="swiper-pagination"></div> -->
+
+        <!-- If we need navigation buttons -->
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+
+        <!-- If we need scrollbar -->
+        <!-- <div class="swiper-scrollbar"></div> -->
+      </div>
+    </div>
+  </section>
+
+  <!-- end new products swipper -->
+  <!-- start section products  -->
+
+  <div class="container pt-5">
+    <ul class="nav nav-tabs">
+      <li class="nav-item">
+        <a class="nav-link active" aria-current="page" data-bs-toggle="tab" href="#new">منتجات حديثة</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" data-bs-toggle="tab" href="#acc">للمطبخ</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" data-bs-toggle="tab" href="#comfort">للغرف</a>
+      </li>
+    </ul>
+    <div class="tab-content">
+      <div class="tab-pane fade mt-5 show active" id="new">
+        <div class="row row-cols-2 row-cols-md-6">
+          <div class="col product mb-3 cars">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0006.jpg" alt="">
+              <div class="product-info">
+                <h3>غسالة وتر لايف 8 كغ – أوتوماتيك </h3>
+                <p>عدة برامج غسيل، توفير في الماء والكهرباء، وسرعة دوران 1200 دورة</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>900$</span>
+                  <span>1000$ </span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-3 cars">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0012.jpg" alt="">
+              <div class="product-info">
+                <h3>سمارٹ آي 4K وايرلس </h3>
+                <p>دقة 4K، تتبع حركة آلي، تنبيهات في الوقت الفعلي وتخزين سحابي.</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>200$</span>
+                  <span>300$ </span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-3 cars">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0061.jpg" alt="">
+              <div class="product-info">
+                <h3>كافيه كلاسيك 19 بار</h3>
+                <p>ضغط قوي، خزان تبخير للقشطة، وحجم مناسب للمطابخ الصغيرة.</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>150$</span>
+                  <span>190$ </span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-3 signs">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0040.jpg" alt="">
+              <div class="product-info">
+                <h3>آيرون برو ستيم 2400 واط</h3>
+                <p>بخار قوي، قاعدة سيراميك مانعة للالتصاق ونظام تنظيف ذاتي.</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>70$</span>
+                  <span>120$ </span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-3 cars">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0044.jpg" alt="">
+              <div class="product-info">
+                <h3>روبو كلينر إكس 360 – تقطيع مساحات مسبق </h3>
+                <p>تنظيف تلقائي بمسارات مبرمجة، جهاز استشعار للحواجز </p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>300$</span>
+                  <span>470$ </span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-3 signs">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0027.jpg" alt="">
+              <div class="product-info">
+                <h3>إيكو كلين 10 مكان </h3>
+                <p>تصميم مدمج، فوهات متعددة لتنظيف عميق واستهلاك منخفض للطاقة و المزيد من المميزات</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>700$</span>
+                  <span>800$ </span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tab-pane fade mt-5" id="acc">
+        <div class="row row-cols-2 row-cols-md-6">
+          <div class="col product mb-3 cars">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0031.jpg" alt="">
+              <div class="product-info">
+                <h3>إكو واتر 3 في 1 – ماء بارد، حار، غازي</h3>
+                <p>نظام تنقية متكامل، ضغط ثابت وإضاءة  و المزيد من المميزات الرائعىةLED.</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>280$</span>
+                  <span>300$ </span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-3 cars">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0016.jpg" alt="">
+              <div class="product-info">
+                <h3>آيس كريم برو 2 لتر – أوتوماتيك</h3>
+                <p>خزان تبريد داخلي، برنامج تجميد سريع، وقابلة لإزالة القطع الداخلية للتنظيف.</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>40$</span>
+                  <span>90$ </span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-3 cars">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0046.jpg" alt="">
+              <div class="product-info">
+                <h3>مايكرو مودرن 25 لتر – بقدرة 900 واط </h3>
+                <p>شاشة LED، إعدادات مسبقة للطبخ وإذابة سريعة.</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>600$</span>
+                  <span>790$ </span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-3 cars">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0054.jpg" alt="">
+              <div class="product-info">
+                <h3>فريش جوس 800 واط – كهرباء</h3>
+                <p>دوران عالي القوة، مصفاة ستانلس ستيل وخزان للعصير المتصل.</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>130$</span>
+                  <span>150$ </span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-3 cars">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0034.jpg" alt="">
+              <div class="product-info">
+                <h3>نيترو فريش 54 لتر – مع مؤقت تشغيل</h3>
+                <p>مؤقت لضبط درجة الحرارة لتعزيز كفاءة الطاقة.</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>430$</span>
+                  <span>500$ </span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-3 signs">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0045.jpg" alt="">
+              <div class="product-info">
+                <h3>سوبر مايكرو 35 لتر – 1100 واط + شواية</h3>
+                <p>وظيفة شواية مدمجة، طهي سريع، وتصميم داخلي لإزالة الزيت بسهولة.</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>300$</span>
+                  <span>400$ </span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tab-pane fade mt-5" id="comfort">
+        <div class="row row-cols-2 row-cols-md-6">
+          <div class="col product mb-3 signs">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0023.jpg" alt="">
+              <div class="product-info">
+                <h3> سمارت روبو ماكس – تكامل صوتي</h3>
+                <p>تحكم صوتي (Google/Alexa)، جدولة يومية وتنظيف موجه للزوايا.</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>576$</span>
+                  <span>600$ </span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-3 signs">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0024.jpg" alt="">
+              <div class="product-info">
+                <h3>سمارت فلو 800 واط – بطارية قابلة للشحن</h3>
+                <p>شحن سريع، شفط قوي، وتصميم مدمج مناسب للسيارات والمساحات الصغيرة.</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>800$</span>
+                  <span>932$ </span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-3 signs">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0038.jpg" alt="">
+              <div class="product-info">
+                <h3>سمارت توربو 50 سم – مع ريموت</h3>
+                <p>تدفق هواء قوي، مؤقت تشغيل، ومعدل ضوضاء منخفض</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>200$</span>
+                  <span>250$</span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-3 signs">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0019.jpg" alt="">
+              <div class="product-info">
+                <h3>وافل ماستر 1000 واط – صفيحة مزدوجة</h3>
+                <p>تحضير سريع للوافل بفضل التسخين المتساوي، ألواح غير لاصقة وتنبيه ضوئي للجاهزية.</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>470$</span>
+                  <span>490$ </span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-3 signs">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0014.jpg" alt="">
+              <div class="product-info">
+                <h3>. فلو آير 52″ ترو باور </h3>
+                <p>خمس شفرات، تحكم عن بُعد، إضاءة LED مدمجة وتوزيع هواء مثالي.</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>437$</span>
+                  <span>450$ </span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-3 signs">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/IMG-20250729-WA0003.jpg" alt="">
+              <div class="product-info">
+                <h3>دسيرت بريس 30 لتر – تبريد صحراوي</h3>
+                <p>خزان مياه كبير، سرعة مروحة قابلة للتعديل، ونقل سهل بعجلات.</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>600$</span>
+                  <span>700$</span>
+                </div>
+                <button onclick="alert('تم إضافة العنصر إالى السلة بنجاح')" class="btn btn-danger w-100">إضافة إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- end section products  -->
+  <!-- start ad section  -->
+
+  <section class="ads">
+    <div class="container">
+      <div class="row row-cols-1 row-cols-md-3 gap-3 flex-md-nowrap m-1">
+        <div class="col ad position-relative d-flex justify-content-center overflow-hidden p-0">
+          <div class="overlay"></div>
+          <img class="img-fluid" src="images/IMG-20250729-WA0021.jpg" alt="">
+          <div class="ad-info">
+            <h3>أحدث البرنادات العالمية</h3>
+            <p>
+              لاتفوت الفرصة
+            </p>
+            <button class="btn btn-danger">تسوق الآن </button>
+          </div>
+        </div>
+        <div class="col ad position-relative d-flex justify-content-center overflow-hidden p-0">
+          <div class="overlay"></div>
+          <img class="img-fluid" src="images/IMG-20250729-WA0015.jpg" alt="">
+          <div class="ad-info">
+            <h3>أحدث البرنادات العالمية</h3>
+            <p>
+              لاتفوت الفرصة
+            </p>
+            <button class="btn btn-danger">تسوق الآن </button>
+          </div>
+        </div>
+        <div class="col ad position-relative d-flex justify-content-center overflow-hidden p-0">
+          <div class="overlay"></div>
+          <img class="img-fluid" src="images/IMG-20250729-WA0028.jpg" alt="">
+          <div class="ad-info">
+            <h3>أحدث البرنادات العالمية</h3>
+            <p>
+              لاتفوت الفرصة
+            </p>
+            <button class="btn btn-danger">تسوق الآن </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- end ad section  -->
+  <!-- start special products  -->
+
+  <section class="week-products" id="discounts">
+    <div class="container">
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4">
+        <div class="col">
+          <h4 class="mini-title">التخفيضات الحصرية</h4>
+
+
+          <div class="mb-2">
+            <a href="product.html">
+              <div class="product-sm d-flex align-items-center">
+                <img class="img-fluid w-25" src="images/IMG-20250729-WA0009.jpg" alt="">
+                <div class="product-info">
+                  <p>كام بحماية خارجيه برو 2.0</p>
+                  <span>230$</span>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="mb-2">
+            <a href="product.html">
+              <div class="product-sm d-flex align-items-center">
+                <img class="img-fluid w-25" src="images/IMG-20250729-WA0043.jpg" alt="">
+                <div class="product-info">
+                  <p>20. بوبتي سوفت – 600 واط</p>
+                  <span>270$</span>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="mb-2">
+            <a href="product.html">
+              <div class="product-sm d-flex align-items-center">
+                <img class="img-fluid w-25" src="images/IMG-20250729-WA0013.jpg" alt="">
+                <div class="product-info">
+                  <p>سبوت لايت إيلومينا – LED 7 واط</p>
+                  <span>70$</span>
+                </div>
+              </div>
+            </a>
+          </div>
+
+
+        </div>
+        <div class="col">
+          <h4 class="mini-title">التخفيضات الحصرية</h4>
+
+
+          <div class="mb-2">
+            <a href="product.html">
+              <div class="product-sm d-flex align-items-center">
+                <img class="img-fluid w-25" src="images/IMG-20250729-WA0016.jpg" alt="">
+                <div class="product-info">
+                  <p>آيس كريم برو 2 لتر – أوتوماتيك</p>
+                  <span>130$</span>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="mb-2">
+            <a href="product.html">
+              <div class="product-sm d-flex align-items-center">
+                <img class="img-fluid w-25" src="images/IMG-20250729-WA0017.jpg" alt="">
+                <div class="product-info">
+                  <p>. بوبماستر 1200 واط – هوائي</p>
+                  <span>40$</span>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="mb-2">
+            <a href="product.html">
+              <div class="product-sm d-flex align-items-center">
+                <img class="img-fluid w-25" src="images/IMG-20250729-WA0018.jpg" alt="">
+                <div class="product-info">
+                  <p>توست إكسبرس – 900 واط</p>
+                  <span>30$</span>
+                </div>
+              </div>
+            </a>
+          </div>
+
+
+        </div>
+        <div class="col">
+          <h4 class="mini-title">التخفيضات الحصرية</h4>
+
+
+          <div class="mb-2">
+            <a href="product.html">
+              <div class="product-sm d-flex align-items-center">
+                <img class="img-fluid w-25" src="images/IMG-20250729-WA0026.jpg" alt="">
+                <div class="product-info">
+                  <p>سمارت شاين 12 مكان</p>
+                  <span>340$</span>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="mb-2">
+            <a href="product.html">
+              <div class="product-sm d-flex align-items-center">
+                <img class="img-fluid w-25" src="images/IMG-20250729-WA0031.jpg" alt="">
+                <div class="product-info">
+                  <p>ووتر كولر ستاند – براد بارد وساخن</p>
+                  <span>190$</span>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="mb-2">
+            <a href="product.html">
+              <div class="product-sm d-flex align-items-center">
+                <img class="img-fluid w-25" src="images/IMG-20250729-WA0032.jpg" alt="">
+                <div class="product-info">
+                  <p>سمارت واتر 2 سطح – باربند بارد</p>
+                  <span>890$</span>
+                </div>
+              </div>
+            </a>
+          </div>
+
+
+        </div>
+        <div class="col">
+          <h4 class="mini-title">التخفيضات الحصرية</h4>
+
+
+          <div class="mb-2">
+            <a href="product.html">
+              <div class="product-sm d-flex align-items-center">
+                <img class="img-fluid w-25" src="images/IMG-20250729-WA0033.jpg" alt="">
+                <div class="product-info">
+                  <p>إكو واتر 3 في 1 – ماء بارد، حار، غازي</p>
+                  <span>760$</span>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="mb-2">
+            <a href="product.html">
+              <div class="product-sm d-flex align-items-center">
+                <img class="img-fluid w-25" src="images/IMG-20250729-WA0046.jpg" alt="">
+                <div class="product-info">
+                  <p>مايكرو مودرن 25 لتر – بقدرة 900 واط</p>
+                  <span>540$</span>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="mb-2">
+            <a href="product.html">
+              <div class="product-sm d-flex align-items-center">
+                <img class="img-fluid w-25" src="images/IMG-20250729-WA0022.jpg" alt="">
+                <div class="product-info">
+                  <p>إير كرافت 6 لتر – طهي صحي</p>
+                  <span>350$</span>
+                </div>
+              </div>
+            </a>
+          </div>
+
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- end special products  -->
+  <!-- start footer  -->
+
+  <footer>
+    <div class="container">
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4">
+
+        <div class="col f1 mb-3">
+          <img class="w-75" src="images/logo.png" alt="logo">
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, odit?
+          </p>
+          <ul class="navbar-nav ml-3">
+            <li><i class="fa-solid fa-location-dot"></i> إدلب - سوريا</li>
+            <li><i class="fa-solid fa-phone"></i>+963996494158</li>
+            <li><i class="fa-solid fa-envelope"></i>rimberio@gmail.com</li>
+          </ul>
+        </div>
+
+        <div class="col f2 mb-3">
+          <h3>أهم الرويابط</h3>
+          <ul class="navbar-nav ">
+            <li><a href="">الرئيسية</a></li>
+            <li><a href="">شركاتنا</a></li>
+            <li><a href="">العقود</a></li>
+            <li><a href="">الإستثمارات</a></li>
+            <li><a href="">الدعم</a></li>
+          </ul>
+        </div>
+
+        <div class="col f3 mb-3">
+          <h3>التصنيفات</h3>
+          <ul class="navbar-nav">
+            <li><a href="">الماركات</a></li>
+            <li><a href="">الموديلات</a></li>
+            <li><a href="">الأنواع</a></li>
+            <li><a href="">الجودة</a></li>
+            <li><a href="">الإكسسوارات</a></li>
+          </ul>
+        </div>
+
+        <div class="col f4 mb-3">
+          <h3>النشرة البريدية</h3>
+          <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Saepe, corrupti.
+          </p>
+          <form action="">
+            <input type="text" placeholder="الرجاء إدخال البريد" class="form-control mb-3 w-75">
+            <button class="btn btn-danger w-75">إشتراك</button>
+          </form>
+        </div>
+
+      </div>
+      <div class="row row-cols-1 row-cols-md-2 mt-3">
+        <div class="col">
+          <img src="images/payments.png" alt="payments">
+        </div>
+        <div class="col d-flex justify-content-end">
+          <p>
+          &copy;  Rimerio company all copyrights saved 2025 
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- end footer  -->
+  <!-- start quick view -->
+
+  <div class="modal fade" id="quick-product" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="exampleModalToggleLabel">إير كرافت 6 لتر – طهي صحي</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+
+          <div class="row row-cols-1 row-cols-md-2">
+            <div class="col">
+              <img class="img-fluid" src="images/IMG-20250729-WA0028.jpg" alt="اسم المنتج">
+              <a href="product.html"> <button class="btn btn-primary w-100">كافة التفاصيل</button></a>
+            </div>
+            <div class="col">
+              <img width="40%" class="mt-3" src="images/product logo.png" alt="صورة البراند">
+              <h1 class="modal-title fs-5 my-3">براد جراند فريز 520 لتر – فريزر سفلي بانزلاق مريح</h1>
+              <p class="product-discription">
+فريزر سفلي عميق بآلية سحب مريحة، أداء تبريد ثابت حتى مع الاستخدام المتكرر، توزيع ذكي للهواء، ومساحة داخلية مُقسّمة بعناية.              </p>
+              <div class="quik-reviews mb-3">
+                <span>تقييمات العملاء : </span>
+                <div class="stars mb-2 d-inline-flex">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+
+              <div class="price mb-3">
+                <span>870$</span>
+                <span>1000$</span>
+              </div>
+
+              <div class="btns d-flex gap-2">
+                <div class="btn-group btns-quantity">
+                  <button type="button" class="btn">+</button>
+                  <button type="button" class="btn">1</button>
+                  <button type="button" class="btn">-</button>
+                </div>
+
+                <div class="d-flex gap-1 add-btn">
+                  <button class="btn btn-danger">إضافة إالى السلة</button>
+                  <button class="btn btn-success">شراء الآن</button>
+                </div>
+              </div>
+
+              <hr>
+              <div class="category mb-3">
+                <span>التصنيفات : </span>
+                <a href=""> ثلاجات سامسونغ</a>
+              </div>
+              <div class="share">
+                <span>المشاركة</span>
+                <div class="shre-icons d-inline-flex gap-2">
+                  <i class="fa-brands fa-facebook"></i>
+                  <i class="fa-brands fa-whatsapp"></i>
+                  <i class="fa-brands fa-instagram"></i>
+                  <i class="fa-brands fa-x-twitter"></i>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="exampleModalToggle2" aria-hidden="true" aria-labelledby="exampleModalToggleLabel2"
+    tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="exampleModalToggleLabel2">Modal 2</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          Hide this modal and show the first with the button below.
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-primary" data-bs-target="#exampleModalToggle" data-bs-toggle="modal">Back to
+            first</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- end quick view  -->
+  <!-- cart -->
+
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="cart" aria-labelledby="offcanvasExampleLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="cart">سلة المشتريات</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="row row-cols-1 row-mini-card">
+
+        <div class="col mini-card d-flex justify-content-between align-items-center">
+          <img class="img-fluid w-25" src="images/IMG-20250729-WA0039.jpg" alt="">
+          <p>مروحة أرضية </p>
+          <div class="btn-group btns-quantity-mini">
+            <button type="button" class="btn">+</button>
+            <button type="button" class="btn">1</button>
+            <button type="button" class="btn">-</button>
+          </div>
+        </div>
+        <div class="col mini-card d-flex justify-content-between align-items-center">
+          <img class="img-fluid w-25" src="images/IMG-20250729-WA0052.jpg" alt="">
+          <p>عصارة فواكه</p>
+          <div class="btn-group btns-quantity-mini">
+            <button type="button" class="btn">+</button>
+            <button type="button" class="btn">1</button>
+            <button type="button" class="btn">-</button> 
+          </div>
+        </div>
+        <div class="col mini-card d-flex justify-content-between align-items-center">
+          <img class="img-fluid w-25" src="images/IMG-20250729-WA0056.jpg" alt="">
+          <p>مكنة اسبريسو</p>
+          <div class="btn-group btns-quantity-mini">
+            <button type="button" class="btn">+</button>
+            <button type="button" class="btn">1</button>
+            <button type="button" class="btn">-</button> 
+          </div>
+        </div>
+
+        <div class="col mini-card d-flex justify-content-between align-items-center">
+          <img class="img-fluid w-25" src="images/IMG-20250729-WA0042.jpg" alt="">
+          <p>كرسي كوي</p>
+          <div class="btn-group btns-quantity-mini">
+            <button type="button" class="btn">+</button>
+            <button type="button" class="btn">1</button>
+            <button type="button" class="btn">-</button>
+          </div>
+        </div>
+      </div>
+      <div class="d-flex flex-column gap-3">
+        <p class="alert alert-danger p-3 my-3 text-center">مجموع المنتجات 1375$ فقط لا غير</p>
+        <a href="cart.html"><button class="btn btn-primary w-100">عرض السلة</button></a>
+        <a href="chekout.html"><button class="btn btn-danger w-100">إتمام الطلب</button></a>
+      </div>
+    </div>
+  </div>
+  <!-- login -->
+
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="login" aria-labelledby="offcanvasExampleLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="login">تسجيل الدخول</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="mini-login">
+        <form>
+          <div class="mb-3">
+            <label for="email" class="form-label">اسم المستخدم </label>
+            <input type="email" class="form-control" id="email" aria-describedby="emailHelp">
+          </div>
+          <div class="mb-3">
+            <label for="password" class="form-label">كلمة المرور</label>
+            <input type="password" class="form-control" id="Password">
+          </div>
+          <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+            <label class="form-check-label" for="exampleCheck1">تذكر بياناتي</label>
+          </div>
+          <button type="submit" class="btn btn-primary w-100">تسجيل الدخول</button>
+        </form>
+
+        <div class="alert alert-danger my-3 text-center">
+          <a href="">انقر هنا في حال نسيت كلمة المرور</a>
+        </div>
+
+        <hr>
+
+        <div class="text-center mt-5">
+          <i class="fa-regular fa-user fa-5x"></i>
+          <p>لا يوجد لديك حساب ؟</p>
+          <a href="" class="btn btn-danger w-100 text-white">إنشاء حساب جديد</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="https://wa.me/+963996494158" class="btn-whatsapp" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+    integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+  <script src="https://unpkg.com/isotope-layout/dist/isotope.pkgd.min.js"></script>
+  <script src="js/bootstrap.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

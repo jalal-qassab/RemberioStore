@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Store | Cart </title>
+    <link rel="icon" href="images/icon.png">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+
+  <!-- start header  -->
+  <header>
+    <div class="top-header d-flex align-items-center py-2">
+      <div class="container">
+        <div class="row">
+          <div class="col-6 col-md-4">
+            <a href="">
+              <img width="120" height="40" src="images/logo.png" alt="logo">
+            </a>
+          </div>
+          <div class="col-6 col-md-4 align-items-center">
+            <input type="text" class="form-control" placeholder="اكتب اسم المنتج للبحث عنه">
+          </div>
+          <div class="col-md-4 left-header d-flex align-items-center d-none d-lg-flex justify-content-end">
+            <a data-bs-toggle="offcanvas" href="#cart" role="button" aria-controls="offcanvasExample">
+              <span>السلة</span>
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+            <a data-bs-toggle="offcanvas" href="#login" role="button" aria-controls="offcanvasExample">
+              <span>تسجيل الدخول</span>
+              <i class="fa-solid fa-user"></i>
+            </a>
+            <a href="">
+              <span>المفضلة</span>
+              <i class="fa-solid fa-heart"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom-header">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+          <button class="navbar-toggler" menu-icon type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div>
+            <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="offcanvas" href="#login">
+              <i class="fa-solid fa-user"></i>
+            </button>
+
+            <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="offcanvas" href="#cart">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+          </div>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">الرئيسية</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#rank">التصنيفات</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#modern">الأحدث</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#sections">الأقسام</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#discounts">التخفيضات</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- end header  -->
+    <!-- start bunner  -->
+
+    <section class="bunner">
+        <h1 class="category-title">
+            سلة المشتريات
+        </h1>
+    </section>
+
+    <!-- end bunner  -->
+
+
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col-md-8">
+                <div class="row row-cols-1 row-mini-card">
+
+
+
+
+
+                    <div class="col mini-card d-flex justify-content-between align-items-center px-3">
+                        <p class="cart-product-title">المنتج</p>
+
+                        <p class="cart-product-title">السعر</p>
+
+                        <p class="cart-product-title">الكمية</p>
+
+                        <p class="cart-product-title">الإجمالي</p>
+                    </div>
+
+                    <div class="col mini-card d-flex justify-content-between align-items-center px-3">
+                        <div class="d-flex flex-column flex-md-row gap-2 align-items-center">
+                            <img class="img-fluid" width="70px" src="images/IMG-20250729-WA0039.jpg" alt="">
+                            <p>مروحة أرضية 3 سرعات بقاعدة ثابتة</p>
+                        </div>
+                        <p>
+                            593$
+                        </p>
+
+                      
+                        <div class="btn-group btns-quantity-mini">
+                            <button type="button" class="btn">+</button>
+                            <button type="button" class="btn">1</button>
+                            <button type="button" class="btn">-</button>
+                        </div>
+                        <p>
+                            593$
+                        </p>
+                    </div>
+                    <div class="col mini-card d-flex justify-content-between align-items-center px-3">
+                        <div class="d-flex  flex-column flex-md-row gap-2 align-items-center">
+                            <img class="img-fluid" width="70px" src="images/IMG-20250729-WA0052.jpg" alt="">
+                            <p>عصارة فواكه كهربائية 2 سرعات</p>
+                        </div>
+                        <p>
+                            250$
+                        </p>
+                   
+
+                        <div class="btn-group btns-quantity-mini">
+                            <button type="button" class="btn">+</button>
+                            <button type="button" class="btn">1</button>
+                            <button type="button" class="btn">-</button>
+                        </div>
+                        <p>
+                            250$
+                        </p>
+                    </div>
+
+                    <div class="col mini-card d-flex justify-content-between align-items-center px-3">
+                        <div class="d-flex  flex-column flex-md-row gap-2 align-items-center">
+                            <img class="img-fluid" width="70px" src="images/IMG-20250729-WA0056.jpg" alt="">
+                            <p>ماكينة إسبريسو ضغط عالي 15 بار</p>
+                        </div>
+                        <p>
+                            360$
+                        </p>
+                       
+
+                        <div class="btn-group btns-quantity-mini">
+                            <button type="button" class="btn">+</button>
+                            <button type="button" class="btn">1</button>
+                            <button type="button" class="btn">-</button>
+                        </div>
+                        <p>
+                            360$
+                        </p>
+
+                    </div>
+                    <div class="col mini-card d-flex justify-content-between align-items-center px-3">
+                        <div class="d-flex  flex-column flex-md-row gap-2 align-items-center">
+                            <img class="img-fluid" width="70px" src="images/IMG-20250729-WA0042.jpg" alt="">
+                            <p>كرسي كوي حديد قابل للطي</p>
+                        </div>
+                        <p>
+                            58$
+                        </p>
+                    
+
+                        <div class="btn-group btns-quantity-mini">
+                            <button type="button" class="btn">+</button>
+                            <button type="button" class="btn">1</button>
+                            <button type="button" class="btn">-</button>
+                        </div>
+                        <p>
+                            58$
+                        </p>
+
+                    </div>
+
+                </div>
+                <div class="code d-flex mt-3 gap-2">
+                    <input type="text" class="form-control w-25">
+                    <button class="btn btn-primary">كوبون الخصم</button>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="summery mt-5">
+                    <h4 class="cart-product-title mb-3">ملخص سلة المشتريات</h4>
+                    <div class="d-flex justify-content-between cart-item">
+                        <p>المجموع</p>
+                        <p>1375$</p>
+                    </div>
+
+                    <div class="d-flex justify-content-between cart-item">
+                        <p>قيمة الخصم</p>
+                        <p>50$</p>
+                    </div>
+
+                    <div class="d-flex justify-content-between cart-item">
+                        <p>الإجمالي</p>
+                        <p>1325$</p>
+                    </div>
+
+
+                    <div class="d-flex justify-content-between">
+                        <button class="btn btn-primary">العودة للمتجر</button>
+                       <a href="chekout.html"><button class="btn btn-danger">الإنتقال للدفع</button></a> 
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+  <!-- start footer  -->
+
+  <footer>
+    <div class="container">
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4">
+
+        <div class="col f1 mb-3">
+          <img class="w-75" src="images/logo.png" alt="logo">
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, odit?
+          </p>
+          <ul class="navbar-nav ml-3">
+            <li><i class="fa-solid fa-location-dot"></i> إدلب - سوريا</li>
+            <li><i class="fa-solid fa-phone"></i>+963996494158</li>
+            <li><i class="fa-solid fa-envelope"></i>rimberio@gmail.com</li>
+          </ul>
+        </div>
+
+        <div class="col f2 mb-3">
+          <h3>أهم الرويابط</h3>
+          <ul class="navbar-nav ">
+            <li><a href="">الرئيسية</a></li>
+            <li><a href="">شركاتنا</a></li>
+            <li><a href="">العقود</a></li>
+            <li><a href="">الإستثمارات</a></li>
+            <li><a href="">الدعم</a></li>
+          </ul>
+        </div>
+
+        <div class="col f3 mb-3">
+          <h3>التصنيفات</h3>
+          <ul class="navbar-nav">
+            <li><a href="">الماركات</a></li>
+            <li><a href="">الموديلات</a></li>
+            <li><a href="">الأنواع</a></li>
+            <li><a href="">الجودة</a></li>
+            <li><a href="">الإكسسوارات</a></li>
+          </ul>
+        </div>
+
+        <div class="col f4 mb-3">
+          <h3>النشرة البريدية</h3>
+          <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Saepe, corrupti.
+          </p>
+          <form action="">
+            <input type="text" placeholder="الرجاء إدخال البريد" class="form-control mb-3 w-75">
+            <button class="btn btn-danger w-75">إشتراك</button>
+          </form>
+        </div>
+
+      </div>
+      <div class="row row-cols-1 row-cols-md-2 mt-3">
+        <div class="col">
+          <img src="images/payments.png" alt="payments">
+        </div>
+        <div class="col d-flex justify-content-end">
+          <p>
+          &copy;  Rimerio company all copyrights saved 2025 
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- end footer  -->
+  <!-- start quick view -->
+
+  <div class="modal fade" id="quick-product" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="exampleModalToggleLabel">إير كرافت 6 لتر – طهي صحي</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+
+          <div class="row row-cols-1 row-cols-md-2">
+            <div class="col">
+              <img class="img-fluid" src="images/IMG-20250729-WA0028.jpg" alt="اسم المنتج">
+              <a href="product.html"> <button class="btn btn-primary w-100">كافة التفاصيل</button></a>
+            </div>
+            <div class="col">
+              <img width="40%" class="mt-3" src="images/product logo.png" alt="صورة البراند">
+              <h1 class="modal-title fs-5 my-3">براد جراند فريز 520 لتر – فريزر سفلي بانزلاق مريح</h1>
+              <p class="product-discription">
+فريزر سفلي عميق بآلية سحب مريحة، أداء تبريد ثابت حتى مع الاستخدام المتكرر، توزيع ذكي للهواء، ومساحة داخلية مُقسّمة بعناية.              </p>
+              <div class="quik-reviews mb-3">
+                <span>تقييمات العملاء : </span>
+                <div class="stars mb-2 d-inline-flex">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+
+              <div class="price mb-3">
+                <span>870$</span>
+                <span>1000$</span>
+              </div>
+
+              <div class="btns d-flex gap-2">
+                <div class="btn-group btns-quantity">
+                  <button type="button" class="btn">+</button>
+                  <button type="button" class="btn">1</button>
+                  <button type="button" class="btn">-</button>
+                </div>
+
+                <div class="d-flex gap-1 add-btn">
+                  <button class="btn btn-danger">إضافة إالى السلة</button>
+                  <button class="btn btn-success">شراء الآن</button>
+                </div>
+              </div>
+
+              <hr>
+              <div class="category mb-3">
+                <span>التصنيفات : </span>
+                <a href=""> ثلاجات سامسونغ</a>
+              </div>
+              <div class="share">
+                <span>المشاركة</span>
+                <div class="shre-icons d-inline-flex gap-2">
+                  <i class="fa-brands fa-facebook"></i>
+                  <i class="fa-brands fa-whatsapp"></i>
+                  <i class="fa-brands fa-instagram"></i>
+                  <i class="fa-brands fa-x-twitter"></i>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="exampleModalToggle2" aria-hidden="true" aria-labelledby="exampleModalToggleLabel2"
+    tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="exampleModalToggleLabel2">Modal 2</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          Hide this modal and show the first with the button below.
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-primary" data-bs-target="#exampleModalToggle" data-bs-toggle="modal">Back to
+            first</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- end quick view  -->
+  <!-- cart -->
+
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="cart" aria-labelledby="offcanvasExampleLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="cart">سلة المشتريات</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="row row-cols-1 row-mini-card">
+
+        <div class="col mini-card d-flex justify-content-between align-items-center">
+          <img class="img-fluid w-25" src="images/IMG-20250729-WA0039.jpg" alt="">
+          <p>مروحة أرضية </p>
+          <div class="btn-group btns-quantity-mini">
+            <button type="button" class="btn">+</button>
+            <button type="button" class="btn">1</button>
+            <button type="button" class="btn">-</button>
+          </div>
+        </div>
+        <div class="col mini-card d-flex justify-content-between align-items-center">
+          <img class="img-fluid w-25" src="images/IMG-20250729-WA0052.jpg" alt="">
+          <p>عصارة فواكه</p>
+          <div class="btn-group btns-quantity-mini">
+            <button type="button" class="btn">+</button>
+            <button type="button" class="btn">1</button>
+            <button type="button" class="btn">-</button> 
+          </div>
+        </div>
+        <div class="col mini-card d-flex justify-content-between align-items-center">
+          <img class="img-fluid w-25" src="images/IMG-20250729-WA0056.jpg" alt="">
+          <p>مكنة اسبريسو</p>
+          <div class="btn-group btns-quantity-mini">
+            <button type="button" class="btn">+</button>
+            <button type="button" class="btn">1</button>
+            <button type="button" class="btn">-</button> 
+          </div>
+        </div>
+
+        <div class="col mini-card d-flex justify-content-between align-items-center">
+          <img class="img-fluid w-25" src="images/IMG-20250729-WA0042.jpg" alt="">
+          <p>كرسي كوي</p>
+          <div class="btn-group btns-quantity-mini">
+            <button type="button" class="btn">+</button>
+            <button type="button" class="btn">1</button>
+            <button type="button" class="btn">-</button>
+          </div>
+        </div>
+      </div>
+      <div class="d-flex flex-column gap-3">
+        <p class="alert alert-danger p-3 my-3 text-center">مجموع المنتجات 1375$ فقط لا غير</p>
+        <a href="cart.html"><button class="btn btn-primary w-100">عرض السلة</button></a>
+        <a href="chekout.html"><button class="btn btn-danger w-100">إتمام الطلب</button></a>
+      </div>
+    </div>
+  </div>
+    <!-- start filter -->
+
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="filter" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="cart"> الفلترة</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+
+            <div class="filter-section sticky-lg-top">
+                <h4 class="filter-title">فلترة البحث</h4>
+
+                <input type="text" class="form-control" placeholder="اكتب اسم المنتج للبحث عنه">
+
+                <select name="" id="" class="form-select mt-3">
+                    <option value="">ثلاجات</option>
+                    <option value="">ثلاجات</option>
+                    <option value="">ثلاجات</option>
+                    <option value="">ثلاجات</option>
+                    <option value="">ثلاجات</option>
+                    <option value="">ثلاجات</option>
+                </select>
+
+                <hr>
+
+                <h4 class="filter-title">فلترة بالتصنيف</h4>
+                <div class="filter-radio d-flex flex-column gap-1">
+                    <div>
+                        <input name="category" type="radio" class="form-check-input">
+                        <label for="" class="form-label">Samsung</label>
+                    </div>
+                    <div>
+                        <input name="category" type="radio" class="form-check-input">
+                        <label for="" class="form-label">LG</label>
+                    </div>
+                    <div>
+                        <input name="category" type="radio" class="form-check-input">
+                        <label for="" class="form-label">Toshipa</label>
+                    </div>
+                    <div>
+                        <input name="category" type="radio" class="form-check-input">
+                        <label for="" class="form-label">ْXiaomi</label>
+                    </div>
+                    <div>
+                        <input name="category" type="radio" class="form-check-input">
+                        <label for="" class="form-label">Huawei</label>
+                    </div>
+
+                </div>
+                <h4 class="filter-title mt-3">فلترة بنوع الحجم</h4>
+                <div class="filter-radio d-flex flex-column gap-1">
+                    <div>
+                        <input name="category" type="radio" class="form-check-input">
+                        <label for="" class="form-label">Samsung</label>
+                    </div>
+                    <div>
+                        <input name="category" type="radio" class="form-check-input">
+                        <label for="" class="form-label">LG</label>
+                    </div>
+                    <div>
+                        <input name="category" type="radio" class="form-check-input">
+                        <label for="" class="form-label">Toshipa</label>
+                    </div>
+                    <div>
+                        <input name="category" type="radio" class="form-check-input">
+                        <label for="" class="form-label">ْXiaomi</label>
+                    </div>
+                    <div>
+                        <input name="category" type="radio" class="form-check-input">
+                        <label for="" class="form-label">Huawei</label>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- end filter  -->
+    <!-- login -->
+
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="login" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="login">تسجيل الدخول</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="mini-login">
+                <form>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">اسم المستخدم </label>
+                        <input type="email" class="form-control" id="email" aria-describedby="emailHelp">
+                    </div>
+                    <div class="mb-3">
+                        <label for="password" class="form-label">كلمة المرور</label>
+                        <input type="password" class="form-control" id="Password">
+                    </div>
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                        <label class="form-check-label" for="exampleCheck1">تذكر بياناتي</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">تسجيل الدخول</button>
+                </form>
+
+                <div class="alert alert-danger my-3 text-center">
+                    <a href="">انقر هنا في حال نسيت كلمة المرور</a>
+                </div>
+
+                <hr>
+
+                <div class="text-center mt-5">
+                    <i class="fa-regular fa-user fa-5x"></i>
+                    <p>لا يوجد لديك حساب ؟</p>
+                    <a href="" class="btn btn-danger w-100 text-white">إنشاء حساب جديد</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <a href="https://wa.me/+963996494158" class="btn-whatsapp" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+    <script src="https://unpkg.com/isotope-layout/dist/isotope.pkgd.min.js"></script>
+    <script src="js/bootstrap.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
